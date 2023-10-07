@@ -1,0 +1,25 @@
+If you want to use hopper.lua to simply keep some chests stocked, or to keep some chests from overflowing, or for a bunch of other reasons, you might want to set a limit on how many items hopper.lua will attempt to transfer.
+
+There are three types of limits:
+- `-from_limit [number]` - Sets a minimum amount of items to keep in the item source, will only take when there's more items than this
+- `-to_limit [number]` - Sets a maximum amount of items to send to the item destination, will only send when there's less items than this
+- `-transfer_limit [number]` - Sets a limit on how many items can be transferred per iteration, paired with `-sleep` this can be used for rate limiting
+
+The above descriptions are vague on what "the source" and "the destination" are, but that's because this part is configurable as well. By default all items in all slots in all the source chests count towards a single unified "number of items" for `-from_limit` to use, but that is rarely useful. The following flags specify other possibilities, and are to be placed after the limit they refer to:
+
+- `-per_chest` - Keeps a separate count for every chest
+- `-per_slot` - Keeps a separate count for every slot
+- `-per_item` - Keeps a separate count for every item name (ignoring nbt)
+- `-per_nbt` - Like `-per_item` but also considers nbt
+
+Multiple of these may be specified for a single limit, for example `-per_chest -per_item` will keep a separate count for every item type in every chest.
+
+Multiple limits may also be specified (even multiple of the same type), in which case hopper.lua will try to satisfy all of them.
+
+Examples:
+
+`hopper *barrel* *dispenser* *arrow* -to_limit 20 -per_chest` - Keeps dispensers stocked with arrows from a central set of stock barrels. The amount of arrows per dispenser is kept low in order to not have stacks upon stacks of arrows stuck in potentially unused dispensers.
+
+`hopper *chest* *dropper* *cobblestone* -from_limit 10000 -per_item` - When connected to some storage system of chests that has more than 10000 cobblestone in it, it will start piping some of that cobblestone to a dropper for disposal purposes. This ensures the storage system won't overflow with cobblestone if you have some quarry connected to it, but that you also don't just throw away all of the cobblestone in case you need some.
+
+`hopper top bottom *diamond* -transfer_limit 1 -sleep 600` - This will transfer a single diamond from the top chest to the bottom chest roughly every 10 minutes. If the chest on the bottom is publicly accessible and the top one is not this can be used as a sort of giveaway system
