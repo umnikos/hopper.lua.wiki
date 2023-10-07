@@ -14,6 +14,4 @@ Example: `hopper *chest* *manipulator* *steak* -to_slot 9` - Keep the last slot 
 
 ### 3. `void`
 
-_The void is an infinite hole that consumes all that you give it and yet remains entirely empty._ Or well, it would be if it existed. This is an imaginary peripheral that _pretends_ to throw away all of your items, and instead just counts how many it would've thrown away if it did. This count can then be used if you're calling hopper.lua using the library api
-
-Example `hopper("self void")` returns 18, therefore there are 18 items in the turtle's inventory
+_The void is an infinite hole that consumes all that you give it and yet remains entirely empty._ Or well, it would be if it existed. This is an imaginary peripheral that _pretends_ to throw away all of your items, and instead just counts how many it would've thrown away if it did, obeying things like `-from_limit` and `-transfer_limit`. This count can then be used if you're calling hopper.lua using the library api. Example `hopper("self void")` returns 18, therefore there are 18 items in the turtle's inventory
