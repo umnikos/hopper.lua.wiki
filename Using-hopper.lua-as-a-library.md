@@ -2,7 +2,7 @@ Hopper.lua can be used within scripts by importing the file as a library. This w
 
 Example program to autocraft buckets:
 
-```
+```lua
 local hopper = require("hopper")
 turtle.select(16)
 while true do
@@ -16,7 +16,6 @@ while true do
   end
   -- regardless of success, output the buckets
   hopper("self *storage*_6959 *bucket* -to_slot_range 1 9")
-
   sleep(1)
 end
 ```
