@@ -10,4 +10,10 @@ Example: `hopper *chest* self *iron_ingot* -to_slot 1 -to_slot 3 -to_slot 6 -to_
 
 Supplying the peripheral name of a manipulator with a bound introspection module in it will act as the inventory of the player the module is bound to (36 slots). If the player is offline it will instead represent a chest with 0 slots, and thus no transfers to and from it will be attempted.
 
-Example: `hopper *chest* *manipulator* *steak* -to_slot 9` - Keep the last slot in your hotbar constantly full of steak to eat 
+Example: `hopper *chest* *manipulator* *steak* -to_slot 9` - Keep the last slot in your hotbar constantly full of steak to eat
+
+### 3. `void`
+
+_The void is an infinite hole that consumes all that you give it and yet remains entirely empty._ Or well, it would be if it existed. This is an imaginary peripheral that _pretends_ to throw away all of your items, and instead just counts how many it would've thrown away if it did. This count can then be used if you're calling hopper.lua using the library api
+
+Example `hopper("self void")` returns 18, therefore there are 18 items in the turtle's inventory
