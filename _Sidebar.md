@@ -1,4 +1,4 @@
-Hopper.lua tutorial:
+## Hopper.lua tutorial:
 
 1. [Basic usage](https://github.com/umnikos/hopper.lua/wiki/Basic-usage)
 2. Specifying slots
