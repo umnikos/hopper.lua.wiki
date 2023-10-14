@@ -5,7 +5,7 @@ There are three types of limits:
 - `-to_limit [number]` - Sets a maximum amount of items to send to the item destination, will only send when there's less items than this
 - `-transfer_limit [number]` - Sets a limit on how many items can be transferred per iteration, paired with `-sleep` this can be used for rate limiting
 
-The above descriptions are vague on what "the source" and "the destination" are, but that's because this part is configurable as well. By default all items in all slots in all the source chests count towards a single unified "number of items" for `-from_limit` to use, but that is rarely useful. The following flags specify other possibilities, and are to be placed after the limit they refer to:
+The above descriptions are vague on what "the source" and "the destination" are, but that's because this part is configurable as well. By default all matching items in all slots in all the source chests count towards a single unified "number of items" for `-from_limit` to use, but that is not always what you want. The following flags specify other possibilities, and are to be placed after the limit they refer to:
 
 - `-per_chest` - Keeps a separate count for every chest
 - `-per_slot` - Keeps a separate count for every slot
@@ -15,6 +15,8 @@ The above descriptions are vague on what "the source" and "the destination" are,
 Multiple of these may be specified for a single limit, for example `-per_chest -per_item` will keep a separate count for every item type in every chest.
 
 Multiple limits may also be specified (even multiple of the same type), in which case hopper.lua will try to satisfy all of them.
+
+An additional option is `-count_all`, which will include items that did not match the filters into the counts. Sometimes useful for very complicated logic.
 
 Examples:
 
