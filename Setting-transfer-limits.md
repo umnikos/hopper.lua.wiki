@@ -16,7 +16,7 @@ Multiple of these may be specified for a single limit, for example `-per_chest -
 
 Multiple limits may also be specified (even multiple of the same type), in which case hopper.lua will try to satisfy all of them.
 
-An additional option is `-count_all`, which will include items that did not match the filters into the counts. Sometimes useful for very complicated logic.
+An additional option is `-count_all`, which will include items that did not match the filters into the counts. Sometimes useful for very complicated logic. (currently this option is global for all limits)
 
 Examples:
 
