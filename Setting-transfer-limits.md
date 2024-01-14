@@ -1,14 +1,17 @@
 If you want to use hopper.lua to simply keep some chests stocked, or to keep some chests from overflowing, or for a bunch of other reasons, you might want to set a limit on how many items hopper.lua will attempt to transfer.
 
-There are three types of limits:
-- `-from_limit [number]` - Sets a minimum amount of items to keep in the item source, will only take when there's more items than this
-- `-to_limit [number]` - Sets a maximum amount of items to send to the item destination, will only send when there's less items than this
+There are five types of limits:
+- `-from_limit [number]`/`-from_limit_min [number]` - Sets a minimum amount of items to keep in the item source, will only take when there's more items than this
+- `-from_limit_max [number]` - If the source contains more items than the specified number then nothing will be transferred 
+- `-to_limit [number]`/`-to_limit_max [number]` - Sets a maximum amount of items to send to the item destination, will only send when there's less items than this
+- `-to_limit_min [number]` - If the destination contains less items than the specified number then nothing will be transferred
 - `-transfer_limit [number]` - Sets a limit on how many items can be transferred per iteration, paired with `-sleep` this can be used for rate limiting
 
 The above descriptions are vague on what "the source" and "the destination" are, but that's because this part is configurable as well. By default all matching items in all slots in all the source chests count towards a single unified "number of items" for `-from_limit` to use, but that is not always what you want. The following flags specify other possibilities, and are to be placed after the limit they refer to:
 
 - `-per_chest` - Keeps a separate count for every chest
 - `-per_slot` - Keeps a separate count for every slot
+- `-per_slot_number` - Keeps a separate count for every slot number (`-per_slot` is equivalent to `-per_chest -per_slot_number`)
 - `-per_item` - Keeps a separate count for every item name (ignoring nbt)
 - `-per_nbt` - Like `-per_item` but also considers nbt
 
