@@ -19,6 +19,8 @@ Multiple of these may be specified for a single limit, for example `-per_chest -
 
 Multiple limits may also be specified (even multiple of the same type), in which case hopper.lua will try to satisfy all of them.
 
+
+
 An additional option is `-count_all`, which will include items that did not match the filters into the counts. Sometimes useful for very complicated logic. (currently this option is global for all limits)
 
 Examples:
@@ -28,3 +30,7 @@ Examples:
 `hopper *chest* *dropper* *cobblestone* -from_limit 10000 -per_item -sleep 60` - When connected to some storage system of chests that has more than 10000 cobblestone in it, it will start piping some of that cobblestone to a dropper for disposal purposes. This ensures the storage system won't overflow with cobblestone if you have some quarry connected to it, but that you also don't just throw away all of the cobblestone in case you need some. Since latency isn't important to this operation and your storage may be huge, a delay of 60 seconds ensures this command doesn't cause much lag.
 
 `hopper top bottom *diamond* -transfer_limit 1 -sleep 600` - This will transfer a single diamond from the top chest to the bottom chest roughly every 10 minutes. If the chest on the bottom is publicly accessible and the top one is not this can be used as a sort of giveaway system
+
+`hopper *chest* *manipulator* -refill -to_limit 32 -per_item` - `-refill` is an alias for `-to_limit_min 1 -per_chest -per_item`. This is a simple command to refill your inventory with supplies from a central chest but only with things that you are currently using (aka. things in your inventory). Useful when building.
+
+`hopper *manipulator* *chest* -from_limit_max 10 -per_item -to_limit_min 1 -per_item` - This is a command to automatically clean your inventory of random mob drops. What a "mob drop" is is defined by the `-to_limit_min`; A mob drop is any item that there's already some of in the mob drops chest. The `-from_limit_max` ensures it only hoppers away small amounts of loot that you just picked up and not large amounts that you took out from a chest and are attempting to transport or craft with.
