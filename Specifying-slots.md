@@ -10,4 +10,4 @@ Examples:
 
 `hopper *barrel* *chest* *sapling* -from_slot_range 2 999` - Move saplings from the barrels and into the chests, but not saplings that are in the first slot of a barrel.
 
-`hopper *chest* *brewing_stand* *:blaze_powder -to_slot 5 -to_limit 1 -per_slot` - Keep connected brewing stands constantly fed with blaze powder, not keeping more than 1 extra powder in each stand
+`hopper *chest*|*barrel* *brewing_stand* *:blaze_powder -to_slot 5 -to_limit 1 -per_slot` - Keep connected brewing stands constantly fed with blaze powder, not keeping more than 1 extra powder in each stand
