@@ -8,7 +8,7 @@ Example: `hopper *chest* self *iron_ingot* -to_slot 1 -to_slot 3 -to_slot 6 -to_
 
 ### 2. Bound introspection module in a manipulator
 
-Supplying the peripheral name of a manipulator with a bound introspection module in it will act as the inventory of the player the module is bound to (36 slots). If the player is offline it will instead represent a chest with 0 slots, and thus no transfers to and from it will be attempted.
+Supplying the peripheral name of a manipulator with a bound introspection module in it will act as the inventory of the player the module is bound to (36 slots) or their ender chest if `-ender` is passed as a flag (27 slots). If the player is offline it will instead represent a chest with 0 slots, and thus no transfers to and from it will be attempted.
 
 Example: `hopper *chest* *manipulator* *steak* -to_slot 9` - Keep the last slot in your hotbar constantly full of steak to eat
 
