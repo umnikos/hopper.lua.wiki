@@ -12,8 +12,15 @@ Supplying the peripheral name of a manipulator with a bound introspection module
 
 Example: `hopper *chest* *manipulator* *steak* -to_slot 9` - Keep the last slot in your hotbar constantly full of steak to eat
 
-### 3. `void`
+### 3. Disk drive peripheral
+
+Any items hoppered into a disk drive will immediately be ejected out of it, essentially making it a more powerful dropper.
+
+Example: `hopper *chest* *drive* *cobble*` - send cobblestone and its relatives to be dropped into lava
+
+### 4. `void`
 
 _The void is an infinite hole that consumes all that you give it and yet remains entirely empty._ Or well, it would be if it existed. This is an imaginary peripheral that _pretends_ to throw away all of your items, and instead just counts how many it would've thrown away if it did, obeying things like `-from_limit` and `-transfer_limit`. This count can then be used if you're calling hopper.lua using the library api. 
 
 Example: If when you call `hopper("self void")` it returns 18, you can conclude from it that there are a total of 18 items in the turtle's inventory
+
