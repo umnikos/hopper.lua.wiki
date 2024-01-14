@@ -13,3 +13,11 @@ Example: `hopper left right minecraft:iron_ingot minecraft:gold_ingot` will only
 Item names also support wildcards
 
 Example: `hopper left right *_ingot` will move any ingots from the left chest to the right one
+
+You can specify multiple sources or destinations by separating them with `|`
+
+Example: `hopper left|right top|bottom` will move anything from the left and right chests to the top and bottom ones.
+
+Priority is given to whichever chest appears sooner in the match.
+
+Example: `hopper top right|bottom` will move items from the top to the right if it can't, but if the chest on the right is full or missing it will move items down instead
