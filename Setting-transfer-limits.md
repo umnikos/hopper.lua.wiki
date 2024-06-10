@@ -21,7 +21,7 @@ Multiple limits may also be specified (even multiple of the same type), in which
 
 
 
-An additional option is `-count_all`, which will include items that did not match the filters into the counts. Sometimes useful for very complicated logic. (currently this option is global for all limits)
+An additional option is `-count_all`, which will include items that did not match the filters into the limit count. Sometimes useful for very complicated logic.
 
 Examples:
 
