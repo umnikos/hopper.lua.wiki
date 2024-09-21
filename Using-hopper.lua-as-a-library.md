@@ -1,6 +1,6 @@
 Hopper.lua can be used within scripts by importing the file as a library. This will give you a single function called `hopper`, which accepts an arguments string with the exact same syntax as the command line interface. This is better than using `shell.run()` to call hopper.lua because it allows for caching various data and thus way faster transfer. The function passes `-once -quiet` by default, use `-forever` and `-verbose` to override them.
 
-Example program to autocraft buckets:
+Example program to autocraft buckets: (Chest `ender_storage_6958` is full of iron ingots and chest `ender_storage_6959` is where the finished buckets should go. The program is written in such a way as to not break if the turtle randomly gets rebooted or the source chest runs out of iron ingots)
 
 ```lua
 local hopper = require("hopper")
@@ -20,4 +20,12 @@ while true do
 end
 ```
 
-Chest `ender_storage_6958` is full of iron ingots and chest `ender_storage_6959` is where the finished buckets should go. The program is written in such a way as to not break if the turtle randomly gets rebooted or the source chest runs out of iron ingots.
+Usage of storages and aliases is also supported. Simply use `-storage` or `-alias` in a command and the definition will be remembered for all further commands.
+
+Example:
+```lua
+local hopper = require("hopper")
+hopper("-alias a *chest*")
+hopper("-alias b *barrel*")
+hopper("a b") -- equivalent to hopper("*chest* *barrel*")  
+```
