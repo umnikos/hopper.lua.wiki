@@ -3,6 +3,7 @@ By default hopper.lua will take items from any slot and place items into any slo
 - `-from_slot_range [from_number] [to_number]` - Specifies an entire range of slots to pull from (including the start and end slots)
 - `-to_slot [number]` - Specify a single slot number to push items to
 - `-to_slot_range [from_number] [to_number]` - Specifies an entire range of slots to push to (including the start and end slots)
+- `-preserve_order`/`-preserve_slots` - Will only do a transfer if the source and destination slots have the same number. Useful for avoiding item shuffling during transfers from chest to chest.
 
 Multiple slots and slot ranges can be specified, in which case it will simply use all of the specified slots
 
