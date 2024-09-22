@@ -1,6 +1,6 @@
 Except in simple scenarios, a single hopper command rarely suffices. In earlier versions of hopper.lua the standard way to have multiple hopper commands run simultaneously was to have each one open in a separate tab with `bg`. This was not ideal, so the multiline command syntax was created.
 
-In short, you can type out several hopper commands and separate them each with `/` to have multiple commands run on a single instance.
+In short, you can type out several hopper commands and separate them each with `/` to have multiple commands run on a single instance. This is a necessity if you want to use the `-storage` flag, but even if you don't it leads to a cleaner setup.
 
 Example: `hopper left right / top bottom` - Moves items from the left chest to the right chest, and from the top chest to the bottom chest.
 
