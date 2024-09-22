@@ -17,6 +17,7 @@ Example:
 ```lua
 shell.openTab([[hopper -sleep 5
   -alias in *chest*_5938
+  -alias out *chest*_5939
   -storage store *barrel*
   / in store
   / store out
