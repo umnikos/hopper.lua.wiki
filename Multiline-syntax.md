@@ -13,7 +13,7 @@ Options can either be per-command or global options. Only a few options are glob
 
 Good practices include using `[[` and `]]` to make a multiline string, putting each hopper command on its own line, and reserving the first command purely for global options.
 
-Example:
+Example: A very simple bulk storage setup, one chest acts as input and another one as output. This is useful for quickly setting up buffers for farms that see irregular production and/or irregular demand.
 ```lua
 shell.openTab([[hopper -sleep 5
   -alias in *chest*_5938
