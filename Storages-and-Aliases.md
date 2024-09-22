@@ -22,7 +22,7 @@ Example: `-alias aAaAa *chest*` is valid, but `-alias a_thing *chest*` is not.
 Identical syntax to `-alias` but with a completely different purpose. Whereas aliases are just shorthands, `-storage` is for setting up an array of chests for storing bulk amounts of items. The chests, crucially, are *not* going to be rescanned over and over, as the assumption is that only hopper.lua will ever put items in and take items out of the chests.
 
 The following requirements must be met before you can use `-storage`:
-1. Nothing other than a single hopper.lua instance should ever put items in or takes items out of the wrapped chests. That includes players, other programs, and other hopper.lua instances.
+1. Nothing other than a single hopper.lua instance should ever put items in or takes items out of the wrapped chests. That includes players, redstone, other programs, and other hopper.lua instances.
   - If that ever happens, restart the hopper.lua instance in order to force it to rescan the storage and thus fix its internal cache.
   - To avoid such accidents, all chests that get wrapped into a storage are no longer individually accessible. 
 2. The wrapped chests must be generic inventories (chests, vanilla barrels, etc.). Turtles, introspection modules, the void, and other weird or picky peripherals are not supported.
