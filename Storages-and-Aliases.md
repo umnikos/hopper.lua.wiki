@@ -24,7 +24,7 @@ Identical syntax to `-alias` but with a completely different purpose. Whereas al
 The following requirements must be met before you can use `-storage`:
 1. Nothing other than a single hopper.lua instance should ever put items in or takes items out of the wrapped chests. That includes players, redstone, other programs, and other hopper.lua instances.
   - If that ever happens, restart the hopper.lua instance in order to force it to rescan the storage and thus fix its internal cache.
-  - To avoid such accidents, all chests that get wrapped into a storage are no longer individually accessible. 
+  - To avoid such accidents, all chests that get wrapped into a storage are no longer individually accessible in the hopper.lua instance.
 2. The wrapped chests must be generic inventories (chests, vanilla barrels, etc.). Turtles, introspection modules, the void, and other weird or picky peripherals are not supported.
 
 Example: A very simple bulk storage setup, one chest acts as input and another one as output. This is useful for quickly setting up buffers for farms that see irregular production and/or irregular demand.
