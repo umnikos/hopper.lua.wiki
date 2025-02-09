@@ -14,9 +14,9 @@ shell.openTab([[hopper
 ]])
 ```
 
-Alias names can only include letters (aka. cannot include numbers, underscores, or other special characters). Alias names are case-sensitive.
+Alias names can only include letters and underscores (aka. cannot include numbers or other special characters). Alias names are case-sensitive.
 
-Example: `-alias aAaAa *chest*` is valid, but `-alias a_thing *chest*` is not.
+Example: `-alias aAaAa *chest*` and `-alias a_thing *chest*` are both valid, but `-alias a-thing *chest*` is not.
 
 ## `-storage`
 Identical syntax to `-alias` but with a completely different purpose. Whereas aliases are just shorthands, `-storage` is for setting up an array of chests for storing bulk amounts of items. The chests, crucially, are *not* going to be rescanned over and over, as the assumption is that only hopper.lua will ever put items in and take items out of the chests.
