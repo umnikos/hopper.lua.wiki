@@ -21,3 +21,7 @@ Example: `hopper left|right top|bottom` will move anything from the left and rig
 Priority is given to whichever chest appears sooner in the match.
 
 Example: `hopper top right|bottom` will move items from the top to the right if it can, but if the chest on the right is full or missing it will move items down instead
+
+## Where next
+
+Visit the [[Physical setup]] page if you are experiencing problems with your setup. For more advanced usage read the rest of the wiki pages.
