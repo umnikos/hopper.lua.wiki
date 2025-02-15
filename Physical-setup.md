@@ -21,10 +21,10 @@ Additionally, the only fast way to transport items to and from the turtle is via
 
 On Forge it just works, on Fabric you need UnlimitedPeripheralWorks installed.
 
-Additionally there is quirkiness with how the crushing wheels work, making the following setup perform very poorly:
+Additionally there is quirkiness with how some blocks such as crushing wheels work, as some of their slots are output slots and not input slots. The following setup wraps the wheels as a chest where slot 1 is the input and slots 2-16 are the outputs.
 <img src="https://github.com/user-attachments/assets/2f0a4936-3252-4091-9390-0ad4f285a78b" width="800">
 
-Instead with the addition of an andesite funnel and an intermediary chest the following setup performs as well as it should:  
+Alternatively for a crushing wheel you could also just use a funnel to achieve the same result in a simpler way  
 <img src="https://github.com/user-attachments/assets/9361c45e-20f3-4e51-87c0-a27cfc0f6e84" width="800">
 
 # AE2 integrations
