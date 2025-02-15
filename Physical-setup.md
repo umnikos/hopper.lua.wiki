@@ -24,7 +24,7 @@ On Forge it just works, on Fabric you need UnlimitedPeripheralWorks installed.
 Additionally there is quirkiness with how the crushing wheels work, making the following setup perform very poorly:
 <img src="https://github.com/user-attachments/assets/2f0a4936-3252-4091-9390-0ad4f285a78b" width="800">
 
-Instead with the addition of an andesite funnel and an intermediary chest the following setup performs as well as it should:
+Instead with the addition of an andesite funnel and an intermediary chest the following setup performs as well as it should:  
 <img src="https://github.com/user-attachments/assets/9361c45e-20f3-4e51-87c0-a27cfc0f6e84" width="800">
 
 # AE2 integrations
