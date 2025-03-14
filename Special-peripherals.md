@@ -1,7 +1,7 @@
 As an abstraction over cc inventory methods, hopper.lua can afford to simplify the way existing peripherals work and to add a few more useful peripheral names to the roster.
 
 ### 0. Fluids
-Fluids are supported and work like items. 1 milibucket of fluid counts as 1 item.
+Fluids are supported and work like items. 1 millibucket of fluid counts as 1 item.
 
 ### 1. `self` peripheral for turtles.
 
