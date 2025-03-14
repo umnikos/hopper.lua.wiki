@@ -3,7 +3,7 @@ As an abstraction over cc inventory methods, hopper.lua can afford to simplify t
 ### 0. Fluids
 Fluids are supported and work like items. 1 millibucket of fluid counts as 1 item.
 
-### 1. `self` peripheral for turtles.
+### 1. `self` peripheral for turtles
 
 If hopper.lua is ran on a turtle that is connected to a wired modem, the `self` peripheral name will be present and will represent the turtle's own inventory (16 slots). It can then transfer items to and from any chests connected to that wired modem
 
