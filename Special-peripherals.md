@@ -12,7 +12,7 @@ Example: `hopper *chest* self *iron_ingot* -to_slot 1 -to_slot 3 -to_slot 6 -to_
 ### 2. AE2 networks
 On fabric with UnlimitedPeripheralWorks, connect an energy cell (yes, an energy cell) to a modem to access the whole network's items and fluids.
 
-On forge with Advanced Peripherals, connect an ME Interface to a modem to access the whole network's items. (fluids are not yet supported)
+On forge with Advanced Peripherals, connect an ME Bridge to a modem to access the whole network's items. (fluids are not yet supported)
 
 ### 3. Disk drive peripheral
 
