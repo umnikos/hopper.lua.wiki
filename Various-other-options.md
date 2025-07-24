@@ -5,3 +5,4 @@
 - `-nbt [nbt string]` - change the filter just before this flag to match only items with the given nbt
 - `-sleep [num]` - set the delay in seconds between each iteration (default is 1)
 - `-debug` - show more information when running and update the information more frequently
+- `-scan_threads [num]` - set the number of threads to be used during scanning. default is 8
