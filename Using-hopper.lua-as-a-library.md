@@ -29,3 +29,13 @@ hopper("-alias a *chest*")
 hopper("-alias b *barrel*")
 hopper("a b") -- equivalent to hopper("*chest* *barrel*")  
 ```
+
+There is also `hopper.list()` for fetching the contents of a set of inventories.
+
+Example:
+```lua
+local hopper = require("hopper")
+local amounts = hopper.list("*chest*")
+print(amounts["minecraft:cobblestone"])
+```
+This is currently less flexible than hoppering into `void`, but it lets you get an entire list of amounts instead of just a single number.
