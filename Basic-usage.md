@@ -22,6 +22,28 @@ Priority is given to whichever chest appears sooner in the match.
 
 Example: `hopper top right|bottom` will move items from the top to the right if it can, but if the chest on the right is full or missing it will move items down instead
 
+## Setting up pipelines
+If you just run a hopper command from the terminal directly it'll stop running the moment the computer reboots (just like any other program would).
+In order to have your command run persistently you must place it in a file called `startup.lua` like so:
+
+`startup.lua`
+```lua
+shell.run("hopper left right")
+```
+
+To confirm you did it correctly simply reboot the computer and you should see the supplied hopper command running.
+
+You can also use `[[` and `]]` to delimit a multi-line string, which is useful for longer commands:
+
+`startup.lua`
+```lua
+shell.run([[
+  hopper left right
+]])
+```
+
+On an advanced computer you can also use `shell.openTab` instead of `shell.run` to have it run in a separate tab
+
 ## Where next
 
 Visit the [[Physical setup]] page if you are experiencing problems with your setup. For more advanced usage read the rest of the wiki pages.
