@@ -23,3 +23,15 @@ shell.openTab([[hopper -sleep 5
   / store out
 ]])
 ```
+
+Since v1.4.3 you can use `--` to add line comments as well.
+Example: The above code but with some comments:
+```lua
+shell.openTab([[hopper -sleep 5 -- increase/decrease delay to taste
+  -alias in *chest*_5938   -- input chest
+  -alias out *chest*_5939  -- output chest
+  -storage store *barrel*  -- array of barrels to keep items in
+  / in store   -- store items in
+  / store out  -- take items out
+]])
+```
