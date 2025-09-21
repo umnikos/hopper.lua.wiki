@@ -23,7 +23,7 @@ Priority is given to whichever chest appears sooner in the match.
 Example: `hopper top right|bottom` will move items from the top to the right if it can, but if the chest on the right is full or missing it will move items down instead
 
 ## Setting up pipelines
-If you just run a hopper command from the terminal directly it'll stop running the moment the computer reboots (just like any other program would).
+If you just run a hopper command from the terminal directly it'll stop running the moment the computer reboots (just like how any other program would).
 In order to have your command run persistently you must place it in a file called `startup.lua` like so:
 
 `startup.lua`
