@@ -46,4 +46,4 @@ On an advanced computer you can also use `shell.openTab` instead of `shell.run` 
 
 ## Where next
 
-Visit the [[Physical setup]] page if you are experiencing problems with your setup. For more advanced usage read the rest of the wiki pages.
+Visit the [[Special peripherals]] and [[Physical setup]] pages if you are experiencing problems with your setup. For more advanced usage read the rest of the wiki pages.
