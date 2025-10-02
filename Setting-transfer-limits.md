@@ -32,7 +32,7 @@ Examples:
 
 `hopper top bottom *diamond* -transfer_limit 1 -sleep 10*60` - This will transfer a single diamond from the top chest to the bottom chest roughly every 10 minutes. If the chest on the bottom is publicly accessible and the top one is not this can be used as a sort of giveaway system
 
-`hopper *chest* *shulker* -refill` - `-refill` is an alias for `-to_limit_min 1 -per_chest -per_item`. This command will essentially sort everything from the chests into shulker boxes without having to specify a bunch of filters.
+`hopper *chest* *shulker* -refill` - Sort everything from the chests into shulker boxes without having to specify a bunch of filters.
 
 `hopper *chest* *manipulator* -refill -to_limit 32 -per_item` - This is a simple command to refill your inventory with supplies from a central chest but only with things that you are currently using (aka. things in your inventory). Useful when building.
 
