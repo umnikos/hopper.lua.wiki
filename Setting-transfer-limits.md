@@ -20,8 +20,9 @@ Multiple of these may be specified for a single limit, for example `-per_chest -
 Multiple limits may also be specified (even multiple of the same type), in which case hopper.lua will try to satisfy all of them.
 
 
-
-An additional option is `-count_all`, which will include items that did not match the filters into the limit count. Sometimes useful for very complicated logic.
+Additional options:
+- `-count_all` - Include items that did not match the filters into the limit count. Sometimes useful for very complicated logic.
+- `-refill` - Alias for `-to_limit_min 1 -per_chest -per_item`. This will essentially make it so that only items of which there's already some of in the destination chest get transferred to that chest 
 
 Examples:
 
