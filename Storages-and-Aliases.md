@@ -8,9 +8,9 @@ Example with multiline syntax (in general `-alias` is most useful with the multi
 shell.openTab([[hopper
   -alias in *chest*_3945
   -alias out *barrel*_2239
-  / in out -from_slot 1 -to_slot 5
-  / in out -from_slot 5 -to_slot 1
-  / in out -from_slot_range 2 4 -preserve_order
+  / in out -from-slot 1 -to-slot 5
+  / in out -from-slot 5 -to-slot 1
+  / in out -from-slot_range 2 4 -preserve-order
 ]])
 ```
 
