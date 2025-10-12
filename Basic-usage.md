@@ -42,8 +42,8 @@ shell.run([[
 ]])
 ```
 
-On an advanced computer you can also use `shell.openTab` instead of `shell.run` to have it run in a separate tab
+On an advanced computer you can use `shell.openTab` instead of `shell.run` to have it run in a separate tab
 
 ## Where next
 
-Visit the [[Special peripherals]] and [[Physical setup]] pages if you are experiencing problems with your setup. For more advanced usage read the rest of the wiki pages.
+For more advanced usage read the rest of the wiki pages. If you are experiencing problems first visit the [[Physical setup]] page and if that doesn't help consider [making an issue](https://github.com/umnikos/hopper.lua/issues)
