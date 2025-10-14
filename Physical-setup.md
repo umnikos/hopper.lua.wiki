@@ -19,13 +19,7 @@ Additionally, the only fast way to transport items to and from the turtle is via
 
 # Create integrations
 
-On Forge it just works, on Fabric you need UnlimitedPeripheralWorks installed.
-
-Additionally there is quirkiness with how some blocks such as crushing wheels work if you wrap them in the following way, as slot 1 is the input and slots 2-16 are the outputs where pushing to the input slot is only possible if all the output slots are empty. Thus `-to-limit 64 -min-batch 64` is the way to push items in and `-from-slot-range 2 16` is the way to pull items out.
-<img src="https://github.com/user-attachments/assets/2f0a4936-3252-4091-9390-0ad4f285a78b" width="800">
-
-Alternatively you could also just use a funnel to achieve the same result in a way simpler way  
-<img src="https://github.com/user-attachments/assets/9361c45e-20f3-4e51-87c0-a27cfc0f6e84" width="800">
+On Fabric you need UnlimitedPeripheralWorks installed, on Forge it works without addons but you need to use `-to-slot 1` when inserting into blocks like the depot and the crushing wheel controller.
 
 # AE2 integrations
 
