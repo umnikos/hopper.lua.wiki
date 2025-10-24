@@ -17,6 +17,8 @@ Connecting the same chest to multiple networks is perfectly okay though, and is 
 Because of api quirks, only a turtle is capable of `.list()`-ing its own inventory, and therefore any logistics code that wants to transfer to and from the turtle must run on said turtle. (use the `self` peripheral name to achieve that through hopper.lua)
 Additionally, the only fast way to transport items to and from the turtle is via a modem, so you should use wired modems for turtle item logistics whenever possible, and at all times when using hopper.lua (`turtle.suck` and `turtle.drop` are just not supported)
 
+If you have a recent enough version of the UnlimitedPeripheralWorks mod installed, the above does not apply as that mod makes all turtles wrappable as inventories. (You should still use wired modems if you're using `self`, though)
+
 # Create integrations
 
 On Fabric you need UnlimitedPeripheralWorks installed, on Forge it works without addons but you need to use `-to-slot 1` when inserting into blocks like the depot and the crushing wheel controller.
