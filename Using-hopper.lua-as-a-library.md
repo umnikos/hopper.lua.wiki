@@ -59,7 +59,7 @@ hopper("left right", logging)
 
 Instead of passing a string to `hopper()` it's possible to pass a table describing the desired operation. This is mostly useful for programmatic query construction as it's less convenient but more structured when compared to passing a string.
 
-The following is a full description of the table-based api as of v1.4.5, written in the style of TypeScript code:
+The following is a description of the table-based api as of v1.4.5, written in the style of TypeScript code:
 
 ```ts
 function hopper(commands: CommandList, logging?: LoggingHooks)
