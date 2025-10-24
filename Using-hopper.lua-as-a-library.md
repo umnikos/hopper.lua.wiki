@@ -89,7 +89,7 @@ type FilterTable = {
 type FilterFunction = (FilterFunctionInformation) => boolean
 type FilterFunctionInformation = {
   chest_name: string,
-  chest_size: number | nil, // nil if the chest has no .size() method, and even if it's a number there might be more slots than the size would suggest
+  chest_size: number | nil, // output of .size() if such a method exists
   slot_number: number, // 0 if there's none
   name: string,
   nbt: string, // "" if there's no nbt data or if the data is unknown and assumed to be none
