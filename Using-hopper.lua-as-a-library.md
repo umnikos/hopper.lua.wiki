@@ -69,6 +69,8 @@ type Command = string | {
   to: string,
   filters?: Filters,
   limits?: Limits,
+  from_slot?: SlotSpecifier,
+  to_slot?: SlotSpecifier,
   once?: boolean,
   // most flags can be used through this api by using
   // their name as the key and then a list of arguments as the value  
@@ -104,6 +106,8 @@ type Limit = {
   per_nbt?: boolean,
   count_all?: boolean,
 }
+type SlotSpecifier = number | (number | NumberRange)[]
+type NumberRange = [number, number]
 
 type LoggingHooks = {
   transferred?: (record: TransferRecord) => void,
