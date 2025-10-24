@@ -62,7 +62,7 @@ Instead of passing a string to `hopper()` it's possible to pass a table describi
 The following is a description of the table-based api as of v1.4.5, written in the style of TypeScript code:
 
 ```ts
-function hopper(commands: CommandList, logging: LoggingHooks)
+function hopper(commands: CommandList, logging?: LoggingHooks)
 type CommandList = Command[] | Command
 type Command = string | { 
   from: string,
@@ -91,5 +91,18 @@ type Limit = {
   per_name?: boolean,
   per_nbt?: boolean,
   count_all?: boolean,
+}
+
+type LoggingHooks = {
+  transferred?: (record: TransferRecord) => void,
+}
+type TransferRecord {
+  transferred: number,
+  from: string,
+  to: string,
+  name: string,
+  displayName: string | nil, // nil if the display name is unknown 
+  nbt: string, // "" if there's no nbt data or if the data is unknown and assumed to be none
+  type: "i" | "f" | "e", // item, fluid, energy
 }
 ```
