@@ -54,3 +54,42 @@ local logging = {
 }
 hopper("left right", logging)
 ```
+
+# Advanced usage
+
+Instead of passing a string to `hopper()` it's possible to pass a table describing the desired operation. This is mostly useful for programmatic query construction as it's less convenient but more structured when compared to passing a string.
+
+The following is a description of the table-based api as of v1.4.5, written in the style of TypeScript code:
+
+```ts
+function hopper(commands: CommandList, logging: LoggingHooks)
+type CommandList = Command[] | Command
+type Command = string | { 
+  from: string,
+  to: string,
+  filters?: Filters,
+  limits?: Limits,
+  once?: boolean,
+  // most flags can be used through this api by using
+  // their name as the key and then a list of arguments as the value  
+  // if the flag doesn't normally have an argument just pass in a dummy value
+  [flagname: string]: (string | number)[] | string | number, 
+}
+type Filters = Filter[] | Filter
+type Filter = string | {
+  name?: string,
+  nbt?: string,
+  tag?: string, // *without* the "$" at the start
+}
+type Limits = Limit[] | Limit
+type Limit = {
+  type: "from" | "to" | "transfer",
+  dir?: "min" | "max",
+  limit: number,
+  per_slot?: boolean,
+  per_chest?: boolean,
+  per_name?: boolean,
+  per_nbt?: boolean,
+  count_all?: boolean,
+}
+```
