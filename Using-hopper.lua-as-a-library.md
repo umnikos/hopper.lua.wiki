@@ -96,7 +96,7 @@ type Limit = {
 type LoggingHooks = {
   transferred?: (record: TransferRecord) => void,
 }
-type TransferRecord {
+type TransferRecord = {
   transferred: number,
   from: string,
   to: string,
