@@ -1,7 +1,9 @@
 As an abstraction over cc inventory methods, hopper.lua can afford to simplify the way existing peripherals work and to add a few more useful peripheral names to the roster.
 
-### 0. Fluids
+### 0. Fluids and energy transer
 Fluids are supported and work like items. 1 millibucket of fluid counts as 1 item.
+
+If a recent enough version of the UnlimitedPeripheralWorks mod is installed (and configured properly) energy is also transferable. Use `-energy` to switch from transferring items and fluids to transferring energy. 1 unit of energy counts as 1 item. Currently the source and destination must work with the same energy unit (aka. energy conversion is not supported)
 
 ### 1. `self` peripheral for turtles
 
