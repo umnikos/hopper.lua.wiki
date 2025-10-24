@@ -91,7 +91,7 @@ type FilterFunctionInformation = {
   nbt: string, // "" if there's no nbt data or if the data is unknown and assumed to be none
   count: number,
   type: "i" | "f" | "e", // item, fluid, energy
-  tags: {...},
+  tags: {...}, // result of getItemDetail(...).tags
 }
 type Limits = Limit[] | Limit
 type Limit = {
