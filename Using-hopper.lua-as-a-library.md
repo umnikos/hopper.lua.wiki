@@ -80,6 +80,8 @@ type Command = string | {
 type Filters = Filter[] | Filter
 type Filter = string | FilterTable | FilterFunction
 type FilterTable = {
+  // at least one of these must be supplied
+  // supplying multiple of these "and"s them together
   name?: string,
   nbt?: string,
   tag?: string, // *without* the "$" at the start
