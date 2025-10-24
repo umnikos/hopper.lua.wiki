@@ -12,7 +12,11 @@ Example: `hopper left right minecraft:iron_ingot minecraft:gold_ingot` will only
 
 Item names also support wildcards
 
-Example: `hopper left right *_ingot` will move any ingots from the left chest to the right one
+Example: `hopper left right *_ingot` will move any items whose name ends in `_ingot` from the left chest to the right one
+
+Item tags are also supported, and are done using `$`
+
+Example: `hopper left right $c:ingots` will move any ingots from the left chest to the right one, including things like `create:andesite_alloy`
 
 You can specify multiple sources or destinations by separating them with `|`
 
