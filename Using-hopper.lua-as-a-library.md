@@ -76,10 +76,22 @@ type Command = string | {
   [flagname: string]: (string | number)[] | string | number, 
 }
 type Filters = Filter[] | Filter
-type Filter = string | {
+type Filter = string | FilterTable | FilterFunction
+type FilterTable = {
   name?: string,
   nbt?: string,
   tag?: string, // *without* the "$" at the start
+}
+type FilterFunction = (FilterFunctionInformation) => boolean
+type FilterFunctionInformation = {
+  chest_name: string,
+  chest_size: number,
+  slot_number: number, // 0 if there's none
+  name: string,
+  nbt: string, // "" if there's no nbt data or if the data is unknown and assumed to be none
+  count: number,
+  type: "i" | "f" | "e", // item, fluid, energy
+  tags: {...},
 }
 type Limits = Limit[] | Limit
 type Limit = {
