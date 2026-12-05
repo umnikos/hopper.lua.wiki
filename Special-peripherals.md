@@ -28,7 +28,7 @@ _The void is an infinite hole that consumes all that you give it and yet remains
 
 Example: If when you call `hopper("self void")` it returns 18, you can conclude from it that there are a total of 18 items in the turtle's inventory
 
-Note: If you want to actually void junk items use a disk drive + lava.
+Note: If you want to actually dispose of items use a disk drive + lava.
 
 ### 5. Bound introspection module in a manipulator
 
