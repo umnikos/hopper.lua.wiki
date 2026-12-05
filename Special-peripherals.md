@@ -28,6 +28,8 @@ _The void is an infinite hole that consumes all that you give it and yet remains
 
 Example: If when you call `hopper("self void")` it returns 18, you can conclude from it that there are a total of 18 items in the turtle's inventory
 
+Note: If you want to actually void junk items use a disk drive + lava.
+
 ### 5. Bound introspection module in a manipulator
 
 Supplying the peripheral name of a manipulator with a bound introspection module in it will act as the inventory of the player the module is bound to (36 slots) or their ender chest if `-ender` is passed as a flag (27 slots). If the player is offline it will instead represent a chest with 0 slots, and thus no transfers to and from it will be attempted.
